@@ -25,3 +25,7 @@ Route::middleware('auth')->group(function () {
     Route::resource('ruang', RuangSidangController::class);
 
 });
+// Endpoint API untuk praktikum deployment
+Route::get('/api/mahasiswa', function () {
+    return \App\Models\Topik::all();
+});
