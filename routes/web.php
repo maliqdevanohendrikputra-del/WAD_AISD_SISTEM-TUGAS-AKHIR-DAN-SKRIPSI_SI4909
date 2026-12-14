@@ -23,9 +23,8 @@ Route::middleware('auth')->group(function () {
     Route::resource('mahasiswa', MahasiswaController::class)->except(['create', 'show']);
     Route::resource('dosen', DosenController::class)->except(['create', 'show']);
     Route::resource('ruang', RuangSidangController::class);
-
 });
-// Endpoint API untuk praktikum deployment
-Route::get('/api/mahasiswa', function () {
+
+Route::get('/api/topik', function () {
     return \App\Models\Topik::all();
 });
