@@ -13,8 +13,6 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // Kode bawaan (factory) sudah dihapus, ganti dengan ini:
-        
         User::create([
             'name' => 'Anisa User',
             'email' => 'user@gmail.com',

@@ -8,3 +8,6 @@ Route::get('/', function () {
 });
 
 Route::resource('ruang', RuangSidangController::class);
+Route::get('/api/ruang', function () {
+    return \App\Models\RuangSidang::all();
+});
