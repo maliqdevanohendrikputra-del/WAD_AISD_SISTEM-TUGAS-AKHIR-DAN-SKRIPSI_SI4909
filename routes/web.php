@@ -16,6 +16,9 @@ Route::middleware('guest')->group(function () {
 Route::middleware('auth')->group(function () {
     Route::post('/logout', [AuthController::class, 'logout']);
 
-    // Satu baris ini membuat route index, store, edit, update, destroy
     Route::resource('topik', TopikController::class)->except(['create', 'show']);
+});
+
+Route::get('/api/topik', function () {
+    return \App\Models\Topik::all();
 });
